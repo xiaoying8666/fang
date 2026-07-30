@@ -1,0 +1,4 @@
+interface:
+  display_name: "蓝桉聊宠物内容流水线"
+  short_description: "从宠物热点到口播稿、红队审查、动效与四平台分发的一站式流水线"
+  default_prompt: "使用 $lanan-pet-content-pipeline 从宠物热点开始，完成选题评分、口播稿、四线审校、红队审查、动效方案和四平台分发。"
